@@ -1,0 +1,9 @@
+flask>=2.0
+pandas
+plotly
+numpy
+streamlit
+seaborn
+matplotlib
+wordcloud
+scikit-learn
